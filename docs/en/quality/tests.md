@@ -1,6 +1,6 @@
 # 🧪 Tests
 
-The suite runs on PHPUnit 11 under PHP 8.2, 8.3 and 8.4 (the CI matrix), with no PHP extension required by the package (the core's `HttpDataSource`, the reference of the HTTP tests, uses `ext-curl`):
+The suite runs on PHPUnit 11 under PHP 8.2, 8.3, 8.4, 8.5 and 8.6 (the CI matrix), with no PHP extension required by the package (the core's `HttpDataSource`, the reference of the HTTP tests, uses `ext-curl`):
 
 ```bash
 XDEBUG_MODE=off vendor/bin/phpunit --no-coverage

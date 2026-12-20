@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-20
+
+A PATCH release for the CI only. No change in `src/` nor in the tests.
+
+### Changed
+
+- **CI**: the test matrix runs PHP 8.2, 8.3, 8.4, 8.5 and 8.6 (8.5 and 8.6 added; the suite passes on PHP 8.5.14 and 8.6.1 with no change). The Quality workflow (mutation testing) runs on every push to `main` instead of every Monday: the code only changes with a push. `infection.json5` says so.
+
+### Notes
+
+- **Suite**: 85 tests, 5042 assertions, the same as in 1.0.1, on PHP 8.2.37, 8.3.37, 8.4.28, 8.5.14 and 8.6.1.
+
 ## [1.0.1] - 2026-10-21
 
 A documentation release: a new page on the architecture of the package and the reasons behind it. No change in `src/`, in the dependencies nor in the behaviour.

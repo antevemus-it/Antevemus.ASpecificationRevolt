@@ -1,6 +1,6 @@
 # 🧪 Testes
 
-A suíte roda no PHPUnit 11 sob o PHP 8.2, 8.3 e 8.4 (a matriz da CI), sem extensão do PHP exigida pelo pacote (a `HttpDataSource` do núcleo, a referência dos testes HTTP, usa o `ext-curl`):
+A suíte roda no PHPUnit 11 sob o PHP 8.2, 8.3, 8.4, 8.5 e 8.6 (a matriz da CI), sem extensão do PHP exigida pelo pacote (a `HttpDataSource` do núcleo, a referência dos testes HTTP, usa o `ext-curl`):
 
 ```bash
 XDEBUG_MODE=off vendor/bin/phpunit --no-coverage

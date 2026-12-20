@@ -6,7 +6,7 @@ PHPUnit 11 test suite of **Antevemus ASpecification Revolt**, the Revolt/Fibers 
 
 - **Test Framework:** PHPUnit 11.5+ (PHP 8.2+), `phpunit.xml.dist` with `failOnWarning`, `failOnDeprecation` and `failOnRisky`
 - **Test Files:** 9 test classes in `tests/Unit` (6), `tests/Property` (1) and `tests/Http` (2), plus the fixtures of `tests/Support`
-- **Total Tests:** 85 tests (1.0.1)
+- **Total Tests:** 85 tests (1.0.2)
 - **Total Assertions:** 5042 assertions, none skipped (PHP 8.4.13; the same suite passes on PHP 8.2.34)
 - **Success Rate:** 100% Passing (0 failures, 0 errors, 0 deprecations)
 - **Runtime Dependencies:** `antevemus/aspecification` ^2.6, `revolt/event-loop` ^1.0, `amphp/amp` ^3.0; the tests also use `amphp/http-server` and `amphp/http-client` (require-dev) and the core's `HttpDataSource` (`ext-curl`) as the reference of the HTTP tests

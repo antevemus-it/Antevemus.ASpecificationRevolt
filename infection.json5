@@ -1,5 +1,5 @@
 // Mutation testing of antevemus/aspecification-revolt (1.0.0): the whole src/ (three classes). Runs in the
-// scheduled workflow (.github/workflows/quality.yml) with a coverage driver (pcov); locally:
+// Quality workflow (.github/workflows/quality.yml, on every push to main) with a coverage driver (pcov); locally:
 //
 //   XDEBUG_MODE=off vendor/bin/infection --threads=max --only-covering-test-cases \
 //       --initial-tests-php-options="-d pcov.enabled=1 -d pcov.directory=$PWD/src"

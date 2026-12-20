@@ -1,7 +1,7 @@
 # Antevemus ASpecification Revolt
 
 [![CI](https://github.com/antevemus-it/Antevemus.ASpecificationRevolt/actions/workflows/tests.yml/badge.svg)](https://github.com/antevemus-it/Antevemus.ASpecificationRevolt/actions/workflows/tests.yml)
-[![Latest Stable Version](https://img.shields.io/badge/release-v1.0.1-blue.svg)](https://github.com/antevemus-it/Antevemus.ASpecificationRevolt/releases)
+[![Latest Stable Version](https://img.shields.io/badge/release-v1.0.2-blue.svg)](https://github.com/antevemus-it/Antevemus.ASpecificationRevolt/releases)
 [![PHP Version](https://img.shields.io/badge/php-%5E8.2-8892BF.svg)](https://www.php.net/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Tests Passing](https://img.shields.io/badge/tests-85%20passed%20%7C%205042%20assertions-success.svg)](docs/pt-BR/quality/tests.md)
@@ -113,7 +113,7 @@ Uma `RevoltDataSource` só ganha com o cliente não bloqueante (as colunas do Am
 
 ## 🧪 Qualidade
 
-- **Testes:** 85 testes PHPUnit (`vendor/bin/phpunit`) e 5042 asserções, 100% passando no PHP 8.4 (e na 8.2; a CI roda 8.2, 8.3 e 8.4): a fonte, o transporte e o runner, a paridade com as fontes do núcleo, propriedades sobre árvores aleatórias, a prova de ganho contra um servidor HTTP local, e os blocos de código da documentação.
+- **Testes:** 85 testes PHPUnit (`vendor/bin/phpunit`) e 5042 asserções, 100% passando no PHP 8.4 (e na 8.2; a CI roda 8.2, 8.3, 8.4, 8.5 e 8.6): a fonte, o transporte e o runner, a paridade com as fontes do núcleo, propriedades sobre árvores aleatórias, a prova de ganho contra um servidor HTTP local, e os blocos de código da documentação.
 - **Paridade:** as mesmas árvores dão os mesmos vereditos, erros de avaliação, requisições falhas, classes de exceção e nomes de fonte por `CallableDataSource`, `HttpDataSource` e `RevoltDataSource` (150 comparações com a fonte callable sob as três políticas, 52 contra o servidor local).
 - **Propriedades:** 300 árvores aleatórias semeadas sobre fontes Revolt em 1 a 3 transportes misturadas com fontes callable: os mesmos vereditos que por fontes callable, sob toda política; cada requisição buscada uma vez; cada transporte chamado no máximo uma vez por estágio.
 - **Teste de mutação:** Infection sobre todo o `src/`, MSI 96,69% (4 mutantes escapados, todos equivalentes); o workflow de Qualidade exige 95%.
